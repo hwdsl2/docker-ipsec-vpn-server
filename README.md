@@ -26,7 +26,7 @@ An IPsec VPN encrypts your network traffic, so that nobody between you and the V
 - **Without Docker:** [IPsec VPN install script](https://github.com/hwdsl2/setup-ipsec-vpn)
 - **VPN:** [WireGuard](https://github.com/hwdsl2/docker-wireguard), [OpenVPN](https://github.com/hwdsl2/docker-openvpn), [Headscale](https://github.com/hwdsl2/docker-headscale)
 - **AI:** [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack) for local LLMs, chat, RAG, voice and AI tools
-- **Books:** [Comprehensive VPN server guide](https://books2read.com/vpn) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide)
+- **Books:** [Comprehensive VPN server guide](https://books2read.com/vpn?store=amazon) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
 
 ## Quick start
 
