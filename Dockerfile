@@ -43,7 +43,7 @@ RUN mkdir -p /etc/rsyslog.d \
          '    stop' \
          '}' > /etc/rsyslog.d/ipsec.conf
 
-RUN wget -t 3 -T 30 -nv -O /opt/src/ikev2.sh https://github.com/hwdsl2/setup-ipsec-vpn/raw/ae78dcdc77546a7856dff783a2cbf5305ac56817/extras/ikev2setup.sh \
+RUN wget -t 3 -T 30 -nv -O /opt/src/ikev2.sh https://github.com/hwdsl2/setup-ipsec-vpn/raw/eae0ed9dfdccee80173b640d699aa70498088849/extras/ikev2setup.sh \
     && chmod +x /opt/src/ikev2.sh \
     && ln -s /opt/src/ikev2.sh /usr/bin
 
