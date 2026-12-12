@@ -23,7 +23,7 @@ IPsec VPN шифрует сетевой трафик, поэтому никто 
 
 **Также доступно:**
 
-- **Книги:** [Comprehensive VPN server guide](docs/vpn-book.md#set-up-your-own-ipsec-vpn-openvpn-and-wireguard-server) · [The Self-Hosted AI Builder’s Guide](https://books2read.com/aiguide?store=amazon)
+- **Книги:** [Comprehensive VPN server guide](docs/vpn-book.md#set-up-your-own-ipsec-vpn-openvpn-and-wireguard-server) · [The Self-Hosted AI Builder’s Guide ($0.99)](https://books2read.com/aiguide?store=amazon)
 - **Без Docker:** [Скрипт установки IPsec VPN](https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/README-ru.md)
 - **VPN:** [WireGuard](https://github.com/hwdsl2/docker-wireguard/blob/main/docs/README-ru.md), [OpenVPN](https://github.com/hwdsl2/docker-openvpn/blob/main/docs/README-ru.md), [Headscale](https://github.com/hwdsl2/docker-headscale/blob/main/docs/README-ru.md)
 - **AI:** [Стек ИИ на своём сервере](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-ru.md) для локальных LLM, чата, RAG, голосовых функций и инструментов ИИ
